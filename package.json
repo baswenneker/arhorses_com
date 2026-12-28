@@ -8,10 +8,10 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@fontsource/cormorant-garamond": "^5.3.1",
-    "@fontsource/mrs-saint-delafield": "^5.3.1",
-    "@fontsource/nunito": "^5.3.1",
-    "@fontsource/outfit": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/mrs-saint-delafield": "^6.0.0",
+    "@fontsource/nunito": "^6.0.0",
+    "@fontsource/outfit": "^6.0.0",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.5.3",
     "tailwindcss": "4.3.5"
